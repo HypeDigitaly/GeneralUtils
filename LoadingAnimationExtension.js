@@ -1,3 +1,4 @@
+import './a11y.js'; // accessible names for the Voiceflow chat buttons (WCAG 4.1.2)
 export const LoadingAnimationExtension = {
   name: 'LoadingAnimation',
   type: 'response',
